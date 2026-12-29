@@ -1,0 +1,376 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #000000;
+    color: #DFDFDF;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    height: 60px;
+    padding: 26px;
+}
+
+.header_brand-div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.header_brand-div a {
+    color: inherit;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.header_navigation-div {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 30px;
+}
+
+.header_navigation-nav {
+    display: flex;
+    gap: 30px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.header_navigation-nav a {
+    color: inherit;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.header_navigation-div-a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.header_navigation-nav a:hover {
+    color: #b6b6b6;
+}
+
+.header_buttons-div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.header_button {
+    padding: 8px 20px;
+    border-radius: 1000px;
+    font-weight: 500;
+    border: none;
+    cursor: grab;
+}
+
+.header_button-test-openai {
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
+
+.header_button-expert {
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+}
+
+.header_button-menu {
+    display: none;
+    padding: 6px;
+    border: none;
+    background: none;
+    font-size: 16px;
+    color: #8F8F8F;
+    cursor: grab;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 26px;
+}
+
+.footer_logos-div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer_logos-div a {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    color: #ffffff;
+    color: inherit;
+    text-decoration: none;
+}
+
+.footer_logos-div svg {
+    width: 18px;
+    height: 18px;
+}
+
+.footer_cookies-div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.footer_cookies-div a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.footer_language-button {
+    background-color: #1F1F1F;
+    color: inherit;
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    border-radius: 1000px;
+    font-weight: 500;
+    border: none;
+    cursor: grab;
+    gap: 8px;
+}
+
+.footer_language-button svg {
+    width: 12px;
+    height: 12px;
+}
+
+.footer_language-button span {
+    color: #8F8F8F;
+}
+
+.main_hero-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 16px 26px;
+}
+
+.main_hero-div {
+    flex: 1;
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 26px;
+}
+
+.main_hero-div span {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.main_hero-div h1 {
+    font-size: 62px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.03em;
+}
+
+.main_hero-div p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.main_hero_img {
+    flex: 1;
+    min-width: 0;
+    border-radius: 8px;
+}
+
+.main_buttons-div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.main_button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 1000px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: grab;
+}
+
+.main_button-darker {
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
+
+.main_solution-section {
+    padding: 80px 26px;
+}
+
+.main_solution-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.main_solution-div>h2 {
+    font-size: 40px;
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    text-align: center;
+    color: #ffffff;
+}
+
+.main_solution-div>p {
+    max-width: 460px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.main_solution-cards {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+.main_solution-single-card {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    gap: 12px;
+    padding: 6px;
+    border-radius: 8px;
+    background-color: #1f1f1f;
+}
+
+.main_solution-single-card img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.main_solution-single-card h3 {
+    margin: 0 10px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.main_solution-single-card p {
+    margin: 0 10px;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.main_solution-single-card ul {
+    margin: 0 10px 32px;
+    padding-left: 16px;
+    font-size: 14px;
+}
+
+.main_solution-single-card .main_button {
+    justify-content: center;
+    margin: auto 10px 10px;
+}
+
+@media (max-width: 1250px) {
+    header {
+        gap: 16px;
+    }
+
+    .header_navigation-nav {
+        display: none;
+    }
+
+    .header_navigation-div {
+        justify-content: flex-end;
+    }
+
+    .header_button-menu {
+        display: block;
+    }
+}
+
+@media (max-width: 768px) {
+    .main_solution-cards {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .main_solution-single-card {
+        flex: none;
+        width: 48%;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .footer_logos-div {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .footer_cookies-div {
+        order: 0;
+        justify-content: center;
+    }
+
+    .header_button {
+        display: none;
+    }
+}
+
+@media (max-width: 1000px) {
+    footer {
+        flex-wrap: wrap;
+        row-gap: 24px;
+    }
+
+    .footer_cookies-div {
+        order: 1;
+        width: 100%;
+    }
+
+    .main_hero-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .main_hero-div,
+    .main_hero_img {
+        flex: none;
+        width: 100%;
+    }
+
+    .main_solution-single-card {
+        width: 100%;
+    }
+}
